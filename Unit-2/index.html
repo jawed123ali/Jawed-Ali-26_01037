@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Event Registration - Jawed Ali</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Tech Fest 2025 - College Event</h1>
+        <p class="desc">
+            Annual Technical Event at Rungta International Skills University. 
+            Fill out the form below to register yourself.
+        </p>
+
+        <form action="#" method="post">
+            
+            <div class="form-group">
+                <label for="name">Participant Name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+            </div>
+
+            
+            <div class="form-group">
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" placeholder="example@email.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit mobile number" required>
+            </div>
+
+            <div class="form-group">
+                <label for="dob">Date of Birth:</label>
+                <input type="date" id="dob" name="dob" required>
+            </div>
+
+            <div class="form-group">
+                <label>Event Category (Select One):</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="category" value="Coding" required> Coding</label>
+                    <label><input type="radio" name="category" value="AI/ML Workshop"> AI/ML Workshop</label>
+                    <label><input type="radio" name="category" value="Quiz"> Technical Quiz</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="sub-category">Or Select Sub-Category (Dropdown):</label>
+                <select id="sub-category" name="sub_category">
+                    <option value="Web Development">Web Development</option>
+                    <option value="Python Programming">Python Programming</option>
+                    <option value="Hackathon">Hackathon</option>
+                </select>
+            </div>
+
+
+            <div class="form-group checkbox-group">
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">I accept the event terms and conditions</label>
+            </div>
+
+            <div class="btn-group">
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jawed Ali - Personal Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #f8fafc;
+            color: #1e293b;
+        }
+
+        header {
+            background-color: #1e3a8a;
+            color: #ffffff;
+            text-align: center;
+            padding: 45px 20px;
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            margin-bottom: 6px;
+        }
+
+        header p {
+            color: #dbeafe;
+            font-size: 1rem;
+        }
+
+        nav {
+            background-color: #0f172a;
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            padding: 12px;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #93c5fd;
+        }
+
+        section {
+            max-width: 800px;
+            margin: 25px auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+        }
+
+        h2 {
+            color: #1e3a8a;
+            margin-bottom: 12px;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 5px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 8px;
+        }
+
+        .skill-badge {
+            background-color: #dbeafe;
+            color: #1e40af;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #0f172a;
+            color: #ffffff;
+            padding: 15px;
+            margin-top: 35px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 id="portfolioName">Jawed Ali</h1>
+        <p id="portfolioRole">Loading...</p>
+    </header>
+
+    <nav>
+        <a href="#about">About Me</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p id="aboutText">Loading...</p>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+        <ul id="educationList"></ul>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills-container" id="skillsList"></div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p><strong>Email:</strong> <span id="contactEmail"></span></p>
+        <p><strong>GitHub:</strong> <span id="contactGithub"></span></p>
+        <p><strong>University:</strong> <span id="contactUni"></span></p>
+    </section>
+
+    <footer>
+        <p>A Project by Jawed Ali | &copy; 2025 Web Development Laboratory</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

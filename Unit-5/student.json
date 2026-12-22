@@ -1,0 +1,35 @@
+{
+  "name": "Jawed Ali",
+  "role": "B.Tech CSE (AIML) Student & Aspiring Web Developer",
+  "about": "Hello! I am Jawed Ali, currently pursuing B.Tech in Computer Science and Engineering (AI & ML) from Rungta International Skills University. I am a 1st Year, 1st Semester student passionate about Web Development, Artificial Intelligence, and Machine Learning.",
+  "education": [
+    {
+      "degree": "B.Tech CSE (AI & ML) - 1st Year, 1st Sem",
+      "institution": "Rungta International Skills University",
+      "details": "Currently Pursuing"
+    },
+    {
+      "degree": "Class 12th (BSEB)",
+      "institution": "Bihar School Examination Board",
+      "details": "Scored 64%"
+    },
+    {
+      "degree": "Class 10th",
+      "institution": "Shivani Devi Saraswati Vidya Mandir",
+      "details": "Scored 72.8%"
+    }
+  ],
+  "skills": [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "Python Basics",
+    "AI/ML Fundamentals",
+    "Git & GitHub"
+  ],
+  "contact": {
+    "email": "jawedali@example.com",
+    "github": "https://github.com/your-username",
+    "university": "Rungta International Skills University"
+  }
+}
